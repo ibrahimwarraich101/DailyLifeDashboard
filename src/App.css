@@ -1,0 +1,187 @@
+.app-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.dashboard-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.section {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.section h2 {
+  margin-top: 0;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #333;
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.navbar-links a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+.navbar-links a:hover {
+  text-decoration: underline;
+}
+
+/* Task Manager */
+.task-form {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.task-form input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px 0 0 4px;
+}
+
+.task-form button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+}
+
+.task-form button:hover {
+  background-color: #0056b3;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.task-item.completed {
+  text-decoration: line-through;
+  color: #888;
+  background-color: #f9f9f9;
+}
+
+.task-item input[type="checkbox"] {
+  margin-right: 15px;
+  cursor: pointer;
+}
+
+/* Habit Tracker */
+.habit-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.habit-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.habit-item.completed {
+  background-color: #d4edda;
+  border-color: #c3e6cb;
+}
+
+.habit-item button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.habit-item.completed button {
+  background-color: #dc3545;
+  color: white;
+}
+
+.habit-item:not(.completed) button {
+  background-color: #28a745;
+  color: white;
+}
+
+/* Routine Cards */
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  width: calc(33.333% - 14px);
+  background-color: #fafafa;
+}
+
+@media (max-width: 768px) {
+  .card {
+    width: calc(50% - 10px);
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    width: 100%;
+  }
+}
+
+.card-title {
+  margin-top: 0;
+  color: #333;
+}
+
+.card-desc {
+  color: #666;
+  font-size: 14px;
+}
+
+.card-status {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.status-Pending {
+  color: #ffc107;
+}
+
+.status-Completed {
+  color: #28a745;
+}
